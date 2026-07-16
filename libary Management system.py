@@ -88,8 +88,8 @@ library.add_book(book1)
 library.add_book(book2)
 
 # Register 2 patrons (students)
-student1 = Student(1, "Alice")
-student2 = Student(2, "Bob")
+student1 = Student(1, "Piyush")
+student2 = Student(2, "Omkar")
 
 library.register_student(student1)
 library.register_student(student2)

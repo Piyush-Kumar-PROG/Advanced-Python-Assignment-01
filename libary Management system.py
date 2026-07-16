@@ -71,9 +71,44 @@ class Library:
             print("This book was not borrowed by this student.")
 
     def display_books(self):
-        print("\nLibrary Books")
+        print("\nLibrary Books:")
         for book in self.books.values():
             print(book)
+
+
+# ---------------- Main Program ----------------
+
+library = Library()
+
+# Add 2 books
+book1 = Book(101, "Python Programming", "Guido van Rossum")
+book2 = Book(102, "Data Structures", "Mark Allen Weiss")
+
+library.add_book(book1)
+library.add_book(book2)
+
+# Register 2 patrons (students)
+student1 = Student(1, "Alice")
+student2 = Student(2, "Bob")
+
+library.register_student(student1)
+library.register_student(student2)
+
+# Display available books
+library.display_books()
+
+# Borrow books
+library.borrow_book(1, 101)   # Alice borrows Python Programming
+library.borrow_book(2, 102)   # Bob borrows Data Structures
+
+# Display books after borrowing
+library.display_books()
+
+# Return one book
+library.return_book(1, 101)
+
+# Display books after returning
+library.display_books()
              
 
                     
